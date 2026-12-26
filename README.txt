@@ -32,5 +32,5 @@ Your servers live in C:\Users\<you>\MCServerManager\servers\
 
 WEBSITE
 -------
-web/    the website (Cloudflare Worker, manager.blackoutsmp.xyz)
+The website lives in the velocity repo, folder server-manager (manager.blackoutsmp.xyz)
 agent/  MC Server Link, the Windows program that runs the servers
