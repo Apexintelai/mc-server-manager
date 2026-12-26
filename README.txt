@@ -28,3 +28,9 @@ EVERYTHING ELSE
 - Hide my IP (playit.gg / own relay), UPnP, own domain, streamer mode, crash helper, tray
 
 Your servers live in C:\Users\<you>\MCServerManager\servers\
+
+
+WEBSITE
+-------
+web/    the website (Cloudflare Worker, manager.blackoutsmp.xyz)
+agent/  MC Server Link, the Windows program that runs the servers
